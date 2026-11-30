@@ -61,6 +61,7 @@ require (
 	github.com/mattn/go-colorable v0.1.16
 	github.com/mattn/go-runewidth v0.0.31
 	github.com/mholt/archives v0.1.5
+	github.com/microsoft/go-winmd v0.0.0-20261124082631-e9531a806c2e
 	github.com/minio/minio-go/v7 v7.4.1
 	github.com/mitchellh/go-homedir v1.1.0
 	github.com/moby/sys/mountinfo v0.7.2
